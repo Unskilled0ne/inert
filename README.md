@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `inert` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # inert
 
 **Server-Side Template Injection, stopped at the root — render user input as data, never as a template — proven both ways in CI.**
